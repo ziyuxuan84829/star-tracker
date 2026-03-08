@@ -1,0 +1,46 @@
+{
+  "total_stars": 3063,
+  "top_repos": [
+    [
+      "Rustchain",
+      134
+    ],
+    [
+      "bottube",
+      112
+    ],
+    [
+      "beacon-skill",
+      80
+    ],
+    [
+      "rustchain-bounties",
+      72
+    ],
+    [
+      "grazer-skill",
+      52
+    ],
+    [
+      "ram-coffers",
+      52
+    ],
+    [
+      "legend-of-elya-n64",
+      39
+    ],
+    [
+      "claude-code-power8",
+      38
+    ],
+    [
+      "amd-rocm-power8-patches",
+      37
+    ],
+    [
+      "exo-cuda",
+      37
+    ]
+  ],
+  "snapshot_date": "2026-03-08"
+}

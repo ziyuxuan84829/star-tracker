@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scottcjn GitHub Star Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #0d1117;
+            color: #c9d1d9;
+        }
+        h1 { color: #58a6ff; }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #161b22;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #30363d;
+        }
+        th { color: #8b949e; }
+        .chart-container {
+            margin: 30px 0;
+            background: #161b22;
+            padding: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>🚀 Scottcjn GitHub Star Tracker</h1>
+    <p>Tracking 122 repositories</p>
+    
+    <div class="stats">
+        <div class="stat-card">
+            <div>Total Stars</div>
+            <div class="stat-value">3,063</div>
+        </div>
+        <div class="stat-card">
+            <div>Repositories</div>
+            <div class="stat-value">122</div>
+        </div>
+        <div class="stat-card">
+            <div>Last Updated</div>
+            <div class="stat-value">2026-03-08</div>
+        </div>
+    </div>
+    
+    <div class="chart-container">
+        <canvas id="starsChart" height="100"></canvas>
+    </div>
+    
+    <h2>Top 10 Repositories</h2>
+    <table>
+        <tr><th>Repository</th><th>Stars</th></tr>
+        <tr><td>Rustchain</td><td>134</td></tr>
+        <tr><td>bottube</td><td>112</td></tr>
+        <tr><td>beacon-skill</td><td>80</td></tr>
+        <tr><td>rustchain-bounties</td><td>72</td></tr>
+        <tr><td>grazer-skill</td><td>52</td></tr>
+        <tr><td>ram-coffers</td><td>52</td></tr>
+        <tr><td>legend-of-elya-n64</td><td>39</td></tr>
+        <tr><td>claude-code-power8</td><td>38</td></tr>
+        <tr><td>amd-rocm-power8-patches</td><td>37</td></tr>
+        <tr><td>exo-cuda</td><td>37</td></tr>
+    </table>
+    
+    <script>
+        const ctx = document.getElementById('starsChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Rustchain', 'bottube', 'beacon-skill', 'rustchain-bounties', 'grazer-skill', 'ram-coffers', 'legend-of-elya-n64', 'claude-code-power8', 'amd-rocm-power8-patches', 'exo-cuda'],
+                datasets: [{
+                    label: 'Stars',
+                    data: [134, 112, 80, 72, 52, 52, 39, 38, 37, 37],
+                    backgroundColor: '#58a6ff'
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: { beginAtZero: true, grid: { color: '#30363d' } },
+                    x: { grid: { display: false } }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
